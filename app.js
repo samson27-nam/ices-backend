@@ -12,6 +12,7 @@ import errorMiddleware from './middlewares/error.middleware.js';
 import authRouter from './routes/auth.route.js';
 import userRouter from './routes/user.route.js';
 import eventRouter from './routes/event.route.js';
+import webhookRouter from './routes/webhook.route.js';
 
 const app = express();
 
@@ -22,11 +23,13 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(limiterMiddleware);
 app.use(errorMiddleware);
+app.use(express.raw({ type: 'application/json' }));
 
 //routes
 app.use('/api/v1/auth', authRouter);
 app.use('/api/v1/users', userRouter);
 app.use('/api/v1/events', eventRouter);
+app.use('/api/v1/webhooks', webhookRouter);
 
 app.get("/", (req, res) => {
     res.send("Welcome to the ICES backend API");

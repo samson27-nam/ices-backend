@@ -8,5 +8,8 @@ export const {
     DB_URI,
     JWT_SECRET,
     JWT_EXPIRES_IN,
-    ADMIN_CODE
+    ADMIN_CODE,
+    PAYCHANGU_API_KEY,
+    PAYCHANGU_API_SECRET,
+    PAYCHANGU_WEBHOOK_SECRET
 } = process.env;

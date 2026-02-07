@@ -8,8 +8,10 @@
     "dev": "nodemon app.js"
   },
   "dependencies": {
+    "@api/paychangu": "file:.api/apis/paychangu",
     "bcryptjs": "^3.0.3",
     "cookie-parser": "~1.4.4",
+    "crypto": "^1.0.1",
     "debug": "~2.6.9",
     "dotenv": "^16.6.1",
     "express": "~4.16.1",
